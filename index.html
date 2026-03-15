@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header class="header">
+      <h1 class="logo">📚 Book Tracker</h1>
+      <button type="button" id="addBtn">Add</button>
+    </header>
+    <dialog id="myDialog">
+      <h2>Add a Book!</h2>
+      <form class="boxContainer">
+        <div class="box">
+          <label for="title">Title:</label>
+          <input type="text" id="title" placeholder="Atomic Habits" />
+        </div>
+        <div class="box">
+          <label for="author">Author:</label>
+          <input type="text" id="author" placeholder="James Clear" />
+        </div>
+        <div class="box">
+          <label for="pages">Pages:</label>
+          <input type="number" id="pages" placeholder="227" />
+        </div>
+        <div class="box">
+          <label for="isRead">Have you read it</label>
+          <input type="checkbox" id="isRead" />
+        </div>
+        <div class="box">
+          <button type="button" id="cancelBtn">Cancel</button>
+          <button type="button" id="okBtn">Ok</button>
+        </div>
+      </form>
+    </dialog>
+    <div class="container">
+      <div class="cardContainer">
+      </div>
+    </div>
+
+    <script src="Library.js"></script>
+</body>
+</html>
